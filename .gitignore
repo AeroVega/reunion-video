@@ -1,0 +1,5 @@
+# Public bootstrap only. Keep production files local.
+*
+!/.gitignore
+!/README.md
+!/shot-list.csv
